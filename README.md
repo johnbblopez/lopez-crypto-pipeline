@@ -205,7 +205,7 @@ crypto-pipeline/
 ### Ingestion
 
 ```bash
-git clone https://github.com/jatjatlopez/lopez-crypto-pipeline
+git clone https://github.com/johnbblopez/lopez-crypto-pipeline
 cd lopez-crypto-pipeline
 
 pip install -r requirements.txt
@@ -265,5 +265,5 @@ docker-compose -f docker-compose.yml up airflow-webserver airflow-scheduler
 ---
 
 <div align="center">
-  Built by <a href="https://github.com/jatjatlopez">John Lopez</a> · <a href="https://lopez-crypto-pipeline.streamlit.app">Live Dashboard</a>
+  Built by <a href="https://github.com/johnbblopez">John Lopez</a> · <a href="https://lopez-crypto-pipeline.streamlit.app">Live Dashboard</a>
 </div>
